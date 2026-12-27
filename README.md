@@ -14,7 +14,7 @@ Extract the ZIP and open `index.html` in your browser. All local paths are relat
 
 ## Publish using GitHub Pages
 1. In GitHub, create a **new public repository** such as `stillscape-audio-labs`. Do not use either of the existing application repositories.
-2. Extract this ZIP. Upload **the contents of the extracted folder**, so `index.html`, `style.css`, the other HTML pages, `assets/`, and `licenses/` are in the repository root. Commit the changes to the main branch. The optional empty `.nojekyll` file prevents Jekyll transformations.
+2. Extract this ZIP. Upload **every extracted file directly** (no subfolders are needed), so `index.html`, `style.css`, the other HTML pages, `still-icon.png`, and all the credit and licence text files are in the repository root. Commit the changes to the main branch. The optional empty `.nojekyll` file prevents Jekyll transformations.
 3. Open repository **Settings → Pages**. Set source to Deploy from a branch, choose `main` and `/(root)`, then Save.
 4. Open the URL GitHub displays once the site is published. Check the home page, support, credits, privacy and terms pages on mobile.
 5. The final legal URLs will be the public Pages base URL followed by `privacy.html` and `terms.html`.
